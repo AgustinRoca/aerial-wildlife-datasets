@@ -341,7 +341,7 @@ This dataset is only available through BaiDuYun, which makes it difficult to acc
 - [EpicDuck Challenge Dataset](https://datadryad.org/dataset/doi:10.5061/dryad.rd736)
 - [British Antarctic Survey (BAS) Penguin Dataset](https://zenodo.org/records/7702635#.ZChnoHZBxD8)
 - [Florida Wading Birds Dataset](https://zenodo.org/records/5033174)
-- [Alaskan Waterfowl Dataset](https://alaska.usgs.gov/products/data.php?dataid=484)
+- [Alaskan Waterfowl Dataset](https://doi.org/10.5066/P9UHP1LE)
 - [Malvinas Islands Penguin and Albatross Dataset](https://research.repository.duke.edu/concern/datasets/kp78gh20s)
 - [Aerial Seabirds West Africa](https://lila.science/datasets/aerial-seabirds-west-africa/)
 - [Texas Waterbirds Dataset](https://drive.google.com/file/d/1hoP1ev8Npj5m0MZWZU7LpjU9c8JYYoFe/view?usp=share_link)

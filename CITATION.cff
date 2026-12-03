@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this list, please cite it as below."
+title: "Aerial Wildlife Datasets for Object Detection"
+type: dataset
+authors:
+  - family-names: Roca
+    given-names: Agustín
+repository-code: "https://github.com/AgustinRoca/aerial-wildlife-datasets"
+license: CC-BY-4.0
+date-released: 2025-03-22
+keywords:
+  - wildlife
+  - aerial imagery
+  - UAV
+  - object detection
+  - datasets

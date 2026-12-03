@@ -355,3 +355,17 @@ This dataset is only available through BaiDuYun, which makes it difficult to acc
 - [NOAA Arctic Seals Dataset](https://lila.science/datasets/noaa-arctic-seals-2019/)
 - [Indian Crocodiles Dataset](https://datadryad.org/stash/landing/show?id=doi%3A10.5061%2Fdryad.s4mw6m98n)
 - [Whales from Space](https://doi.org/10.5285/C1AFE32C-493C-4DC7-AF9F-649593B97B2C)
+
+## Contributing
+
+To suggest a dataset, open an issue or a pull request with the same fields used above: species, method, view, location, date, image count, channels, annotation format, a sample image and the paper.
+
+A weekly link check runs on GitHub Actions, so broken dataset links show up as a failed run.
+
+## Citation
+
+If this list helps your work, please cite it with the metadata in [`CITATION.cff`](CITATION.cff), or use "Cite this repository" on GitHub.
+
+## License
+
+The text of this list is licensed under [CC BY 4.0](LICENSE). Sample images in `imgs/` belong to the authors of each dataset. They are shown here, resized, for reference under each dataset's own license.

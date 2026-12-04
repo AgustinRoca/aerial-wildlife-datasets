@@ -2,6 +2,8 @@
 
 This repository contains a collection of wildlife annotated images from aerial view (either drones or satellites). Please create an issue if you want to add a dataset to this list.
 
+**Date** is when the images were taken. Entries marked "Published" give the year of the dataset's paper instead.
+
 ## Table of Contents
 
 - [Grassland Animals Datasets](#grassland-animals-datasets)
@@ -102,22 +104,22 @@ https://dataverse.uliege.be/file.xhtml?fileId=11098&version=1.0
 - **View**: Birdview
 - **Location**: DRC, Botswana, Namibia, South Africa
 - **Date**: 2014-2018
-- **Images**: It contains 10,239 images in total
-    - 6,962 train images
+- **Images**: It contains 1,297 images (897 from Virunga, DRC, and 400 from the [Aerial Elephant Dataset](#the-aerial-elephant-dataset-aed)) with 10,239 annotated animals, split by animal as follows
+    - 6,962 train animals
         - 1,058 buffalos
         - 2,012 elephants
         - 1,732 kobs
         - 1,678 topis
         - 316 warthogs
         - 166 waterbucks
-    - 978 validation images
+    - 978 validation animals
         - 102 buffalos
         - 264 elephants
         - 161 kobs
         - 369 topis
         - 43 warthogs
         - 39 waterbucks
-    - 2,299 test images
+    - 2,299 test animals
         - 349 buffalos
         - 688 elephants
         - 477 kobs
@@ -139,7 +141,7 @@ https://dataverse.uliege.be/file.xhtml?fileId=11098&version=1.0
 
 https://scholarsjunction.msstate.edu/gri-publications/2/
 
-The paper report more images than there are publicly available. The following specifiations are based on the available images, which are specified in this paper: https://www.nature.com/articles/s41598-023-37295-7.pdf
+The paper reports more images than are publicly available. The following specifications are based on the available images, which are specified in this paper: https://www.nature.com/articles/s41598-023-37295-7.pdf
 
 - **Species**: Cow, Horse, White-tailed deer
 - **Method**: UAV
@@ -175,11 +177,11 @@ The paper report more images than there are publicly available. The following sp
 
 https://github.com/UCSB-VRL/WildlifeMapper
 
-- **Species**: cattle, white-bearded wildebeest, topi, shoats, kongoni, waterbuck, impala, Grant’s gazelle, Thomson’s gazelle, Cape buffalo, zebra, ostrich, Masai giraffe, warthog, eland, donkey, hyena, hippopotomus, lion, and elephant
+- **Species**: cattle, white-bearded wildebeest, topi, shoats, kongoni, waterbuck, impala, Grant’s gazelle, Thomson’s gazelle, Cape buffalo, zebra, ostrich, Masai giraffe, warthog, eland, donkey, hyena, hippopotamus, lion, and elephant
 - **Method**: UAV
 - **View**: Birdview
-- **Location**: Democratic Republic of Congo (DRC), Botswana, Namibia, and South Africa
-- **Date**: 2024
+- **Location**: Masai Mara, Kenya
+- **Date**: Published 2024
 - **Images**: It contains 11,151 images in total
 - **Channels**: RGB
 - **Annotation format**: XML, KML or GeoJSON
@@ -300,7 +302,7 @@ https://sites.google.com/view/elizabethbondi/dataset
 - **Method**: UAV
 - **View**: Oblique
 - **Location**: South Africa, Malawi and Zimbabwe
-- **Date**: 2020
+- **Date**: Published 2020
 - **Images**: It contains 48 real-world videos (1300 frames on average) and 124 synthetic videos (800 frames on average)
 - **Channels**: Thermal
 - **Annotation format**: MOT
@@ -322,14 +324,12 @@ This dataset is only available through BaiDuYun, which makes it difficult to acc
 - **Method**: UAV
 - **View**: Birdview and Oblique
 - **Location**: China
-- **Date**: 2021
+- **Date**: Published 2021
 - **Images**: It contains 53,644 images in total with 4,049,168 annotations
 - **Channels**: RGB
 - **Annotation format**: Dots (unknown format)
 
-<p float="center">
-    <img src="imgs/animaldrone/dataset.jpg" width="99%" />
-</p>
+Sample images are shown in the paper.
 
 **Paper**: Zhu, P., Peng, T., Du, D., Yu, H., Zhang, L., & Hu, Q. (2021). Graph regularized flow attention network for video animal counting from drones. IEEE Transactions on Image Processing, 30, 5339-5351. https://isrc.iscas.ac.cn/zhanglibo/pdfs/2021/IEEE_Transactions_on_Image_Processing_2021_02.pdf
 

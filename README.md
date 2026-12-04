@@ -4,8 +4,30 @@ This repository contains a collection of wildlife annotated images from aerial v
 
 **Date** is when the images were taken. Entries marked "Published" give the year of the dataset's paper instead.
 
+## Summary
+
+| Dataset | Animals | Channels | View | Location | Size | Annotations | License |
+|---|---|---|---|---|---|---|---|
+| [U. Sherbrooke Red Deer](#u-sherbrooke-red-deer-dataset) | Red deer | RGB | Birdview | Canada | 4,071 images | COCO JSON | CC BY-NC 4.0 |
+| [WAID](#waid-wildlife-aerial-images-from-drone) | 6 species, incl. livestock and seals | RGB | Birdview & oblique | Various | 14,375 images | YOLO | Not stated |
+| [Liège African Mammals](#liege-university-of-african-mammals-dataset) | 6 African mammals | RGB | Birdview | DRC, Botswana, Namibia, South Africa | 1,297 images | CSV | Not stated |
+| [AWIR](#awir-aerial-wildlife-image-repository) | Cow, horse, white-tailed deer | RGB & thermal | Birdview | USA | 164 images | YOLO | Not stated |
+| [WildlifeMapper](#wildlifemapper-dataset) | 20 species | RGB | Birdview | Kenya | 11,151 images | XML, KML or GeoJSON | Not stated |
+| [Wageningen](#wageningen-dataset) | Elephant, giraffe, zebra | RGB | Oblique | Kenya | 561 images | CSV | CC0 1.0 |
+| [AED](#the-aerial-elephant-dataset-aed) | Elephant | RGB | Birdview | South Africa, Botswana, Namibia | 2,101 images | CSV (points) | CC0 1.0 |
+| [Kenyan Zebras](#kenyan-zebras-dataset) | Zebra | RGB | Oblique | Kenya | 30,627 images | COCO JSON | Not stated |
+| [African ungulate and gelada](#african-ungulate-and-gelada-dataset) | Ungulates, gelada, humans | RGB | Birdview | Ethiopia, Kenya | 1,982 images | COCO JSON | CC0 1.0 |
+| [BIRDSAI](#birdsai-benchmarking-ir-dataset-for-surveillance-with-aerial-intelligence) | African animals and humans | Thermal | Oblique | South Africa, Malawi, Zimbabwe | 172 videos | MOT | CDLA-Permissive 1.0 |
+| [AnimalDrone](#animaldrone) | 10 species | RGB | Birdview & oblique | China | 53,644 images | Points | Not stated |
+| [SAVMAP](#savmap) | Large mammals (no species labels) | RGB | Not stated | Namibia | 3.5 GB of images | Polygons (crowdsourced) | AFL 3.0 |
+| [BuckTales](#bucktales) | Blackbuck | RGB | Birdview | India | 12 videos + 320 images | MOT17, COCO, YOLO | CC BY-SA 4.0 |
+| [KABR](#kabr-kenyan-animal-behavior-recognition) | Giraffe, plains and Grevy's zebras | RGB | Not stated | Kenya | 10+ hours of video | Behaviour labels (no boxes) | CC0 1.0 |
+| [MMLA](#mmla-multi-environment-multi-species-low-altitude-drone-dataset) | Zebras, giraffes, onager, wild dog | RGB | Not stated | Kenya, USA | 155,074 frames | YOLO | CC0 1.0 |
+| [Waterfowl Thermal](#uav-derived-waterfowl-thermal-imagery-dataset) | Waterfowl | Thermal (+ RGB) | Birdview | USA | 542 images | CSV | CC BY 4.0 |
+
 ## Table of Contents
 
+- [Summary](#summary)
 - [Grassland Animals Datasets](#grassland-animals-datasets)
   - [U. Sherbrooke Red Deer Dataset](#u-sherbrooke-red-deer-dataset)
   - [WAID (Wildlife Aerial Images from Drone)](#waid-wildlife-aerial-images-from-drone)
@@ -18,6 +40,12 @@ This repository contains a collection of wildlife annotated images from aerial v
   - [African ungulate and gelada dataset](#african-ungulate-and-gelada-dataset)
   - [BIRDSAI (Benchmarking IR Dataset for Surveillance with Aerial Intelligence)](#birdsai-benchmarking-ir-dataset-for-surveillance-with-aerial-intelligence)
   - [AnimalDrone](#animaldrone)
+  - [SAVMAP](#savmap)
+  - [BuckTales](#bucktales)
+  - [KABR (Kenyan Animal Behavior Recognition)](#kabr-kenyan-animal-behavior-recognition)
+  - [MMLA (Multi-Environment, Multi-Species, Low-Altitude Drone Dataset)](#mmla-multi-environment-multi-species-low-altitude-drone-dataset)
+- [Bird Datasets](#bird-datasets)
+  - [UAV-derived Waterfowl Thermal Imagery Dataset](#uav-derived-waterfowl-thermal-imagery-dataset)
 - [Other related datasets](#other-related-datasets)
   - [Birds](#birds)
   - [Other animals](#other-animals)
@@ -44,6 +72,7 @@ https://doi.org/10.5683/SP3/TELIYD
         - 86 images with red deer (675 total deer)
 - **Channels**: RGB
 - **Annotation format**: COCO JSON
+- **License**: CC BY-NC 4.0
 
 <p float="center">
   <img src="imgs/usherbrooke/S_wds_train_23.JPG" width="49%" />
@@ -86,6 +115,7 @@ https://github.com/xiaohuicui/WAID
         - 74 images with kiang
 - **Channels**: RGB
 - **Annotation format**: YOLO
+- **License**: Not stated (the repository has no license)
 
 <p float="center">
   <img src="imgs/waid/00230018-a254-4dd4-92ed-3d7af03a4097_jpg.rf.99c3a40f59cf7519d3c3c4bc8cc593ae.jpg" width="32%" />
@@ -128,6 +158,7 @@ https://dataverse.uliege.be/file.xhtml?fileId=11098&version=1.0
         - 36 waterbucks
 - **Channels**: RGB
 - **Annotation format**: CSV
+- **License**: Not stated
 
 <p float="center">
     <img src="imgs/uliege/0af7b1ea3a107e511353adbaba10c2e55a0bddf2.JPG" width="32%" />
@@ -163,6 +194,7 @@ The paper reports more images than are publicly available. The following specifi
         - 10 images with horse (30 total horses)
 - **Channels**: RGB & Thermal
 - **Annotation format**: YOLO
+- **License**: Not stated
 
 <p float="center">
   <img src="imgs/awir/CA_DJI_0484.jpg" width="24%" />
@@ -185,6 +217,7 @@ https://github.com/UCSB-VRL/WildlifeMapper
 - **Images**: It contains 11,151 images in total
 - **Channels**: RGB
 - **Annotation format**: XML, KML or GeoJSON
+- **License**: Not stated for the data (the code is MIT)
 
 <p float="center">
     <img src="imgs/wildlifemapper/image668.jpg" width="49%" />
@@ -217,6 +250,7 @@ https://data.4tu.nl/articles/dataset/Improving_the_precision_and_accuracy_of_ani
         - 301 zebras
 - **Channels**: RGB
 - **Annotation format**: CSV
+- **License**: CC0 1.0
 
 <p float="center">
     <img src="imgs/wageningen/DPP_00398.JPG" width="32%" />
@@ -243,6 +277,7 @@ https://zenodo.org/records/3234780
         - 3,056 elephants
 - **Channels**: RGB
 - **Annotation format**: CSV (points)
+- **License**: CC0 1.0
 
 <p float="center">
     <img src="imgs/aed/4f4bfaab010674f6f1046db9e20151ebd96e73c7.jpg" width="49%" />
@@ -264,6 +299,7 @@ https://keeper.mpdl.mpg.de/d/a9822e000aff4b5391e1/
     - 162,799 zebras (258 unique zebras)
 - **Channels**: RGB
 - **Annotation format**: COCO JSON
+- **License**: Not stated
 
 <p float="center">
     <img src="imgs/kenyanzebras/000003.jpg" width="32%" />
@@ -286,6 +322,7 @@ https://edmond.mpdl.mpg.de/dataset.xhtml?persistentId=doi:10.17617/3.EMRZGH
 - **Images**: It contains 1,982 images in total
 - **Channels**: RGB
 - **Annotation format**: COCO JSON
+- **License**: CC0 1.0
 
 <p float="center">
     <img src="imgs/africanungulate/DJI_0002 (2).mp4_frame_3354.jpg" width="49%" />
@@ -306,6 +343,7 @@ https://sites.google.com/view/elizabethbondi/dataset
 - **Images**: It contains 48 real-world videos (1300 frames on average) and 124 synthetic videos (800 frames on average)
 - **Channels**: Thermal
 - **Annotation format**: MOT
+- **License**: CDLA-Permissive 1.0
 
 <p float="center">
     <img src="imgs/birdsai/0000000359_0000000000_0000000064.jpg" width="49%" />
@@ -328,16 +366,111 @@ This dataset is only available through BaiDuYun, which makes it difficult to acc
 - **Images**: It contains 53,644 images in total with 4,049,168 annotations
 - **Channels**: RGB
 - **Annotation format**: Dots (unknown format)
+- **License**: Not stated (the repository has no license)
 
 Sample images are shown in the paper.
 
 **Paper**: Zhu, P., Peng, T., Du, D., Yu, H., Zhang, L., & Hu, Q. (2021). Graph regularized flow attention network for video animal counting from drones. IEEE Transactions on Image Processing, 30, 5339-5351. https://isrc.iscas.ac.cn/zhanglibo/pdfs/2021/IEEE_Transactions_on_Image_Processing_2021_02.pdf
 
+### SAVMAP
+
+https://doi.org/10.5281/zenodo.1204408
+
+- **Species**: Large mammals (no species labels)
+- **Method**: Fixed-wing UAV
+- **View**: Not stated
+- **Location**: Kuzikus Wildlife Reserve, Namibia
+- **Date**: May 2014
+- **Images**: The dataset page doesn't give a count. It is a 3.5 GB archive of raw JPEG images.
+- **Channels**: RGB
+- **Annotation format**: Polygons from a crowdsourcing campaign (ESRI Shapefile and GeoJSON). The dataset page warns that they contain many false positives and should not be used directly as ground truth.
+- **License**: Academic Free License 3.0
+
+**Paper**: Rey, N., Volpi, M., Joost, S., & Tuia, D. (2017). Detecting animals in African Savanna with UAVs and the crowds. Remote Sensing of Environment, 200, 341-351. https://doi.org/10.1016/j.rse.2017.08.026
+
+### BuckTales
+
+https://doi.org/10.17617/3.JCZ9WK
+
+- **Species**: Blackbuck
+- **Method**: UAV (three flying at once, 80 m above ground)
+- **View**: Birdview
+- **Location**: Tal Chhapar Wildlife Sanctuary, India
+- **Date**: March 2023
+- **Images**: Three parts
+    - Tracking: 12 videos (5.4K, about 66 s each) with 1.2 million boxes in 680 tracks
+    - Re-identification: 730 individuals filmed by two UAVs at the same time
+    - Detection: 320 images with 18,488 boxes
+- **Channels**: RGB
+- **Annotation format**: MOT17 (tracking), COCO and YOLO (detection), custom (re-identification)
+- **License**: CC BY-SA 4.0
+
+**Paper**: Naik, H., Yang, J., Das, D., Crofoot, M. C., Rathore, A., & Sridhar, V. H. (2024). BuckTales: A multi-UAV dataset for multi-object tracking and re-identification of wild antelopes. Advances in Neural Information Processing Systems 37 (Datasets and Benchmarks Track). https://arxiv.org/abs/2411.06896
+
+### KABR (Kenyan Animal Behavior Recognition)
+
+https://huggingface.co/datasets/imageomics/KABR
+
+- **Species**: Giraffe, plains zebra, Grevy's zebra
+- **Method**: UAV
+- **View**: Not stated
+- **Location**: Mpala Research Centre, Kenya
+- **Date**: January 2023
+- **Images**: More than 10 hours of annotated video (5472×3078 px), cut into one clip per animal ("mini-scenes")
+- **Channels**: RGB
+- **Annotation format**: Behaviour labels per frame in Charades format (7 behaviours plus "occluded"). There are no bounding boxes.
+- **License**: CC0 1.0
+
+**Paper**: Kholiavchenko, M., Kline, J., Ramirez, M., Stevens, S., Sheets, A., Babu, R., ... & Stewart, C. (2024). KABR: In-Situ Dataset for Kenyan Animal Behavior Recognition from Drone Videos. In Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (pp. 31-40). https://openaccess.thecvf.com/content/WACV2024W/CV4Smalls/papers/Kholiavchenko_KABR_In-Situ_Dataset_for_Kenyan_Animal_Behavior_Recognition_From_Drone_WACVW_2024_paper.pdf
+
+### MMLA (Multi-Environment, Multi-Species, Low-Altitude Drone Dataset)
+
+https://huggingface.co/collections/imageomics/mmla-67f572d3ba17fca922c80182
+
+- **Species**: Plains zebra, Grevy's zebra, reticulated giraffe, Masai giraffe, Persian onager, African wild dog
+- **Method**: UAV (DJI and Parrot)
+- **View**: Not stated
+- **Location**: Mpala Research Centre and Ol Pejeta Conservancy, Kenya; The Wilds, Ohio, USA
+- **Date**: January 2023 (Mpala), April-July 2024 (The Wilds), January-February 2025 (Ol Pejeta)
+- **Images**: 155,074 frames from 37 videos, with 811K annotations
+- **Channels**: RGB
+- **Annotation format**: YOLO
+- **License**: CC0 1.0
+
+**Paper**: Kline, J., Stevens, S., Maalouf, G., Rondeau Saint-Jean, C., Nguyen Ngoc, D., Mirmehdi, M., ... & Schultz Lundquist, U. P. (2025). MMLA: Multi-Environment, Multi-Species, Low-Altitude Drone Dataset. arXiv preprint arXiv:2504.07744. https://arxiv.org/abs/2504.07744
+
+## Bird Datasets
+
+### UAV-derived Waterfowl Thermal Imagery Dataset
+
+https://data.mendeley.com/datasets/46k66mz9sz/4
+
+- **Species**: Waterfowl (species not given)
+- **Method**: UAV, flown at 200 ft above ground
+- **View**: Birdview
+- **Location**: Straightwater WMA, a playa wetland in Nebraska, USA
+- **Date**: Spring, year not stated (dataset published 2021)
+- **Images**: It contains 542 thermal images (640×512 px)
+    - 355 images with waterfowl
+    - 187 images without waterfowl
+    - plus a test orthomosaic of Smith WPA with 2,915 annotated animals
+- **Channels**: Thermal, with the matching RGB images for reference
+- **Annotation format**: CSV (bounding boxes)
+- **License**: CC BY 4.0
+
+<p float="center">
+  <img src="imgs/waterfowl/20180322_101802_359_R_visual.jpg" width="24%" />
+  <img src="imgs/waterfowl/20180322_101802_359_R.jpg" width="24%" />
+  <img src="imgs/waterfowl/20180322_102050_059_R_visual.jpg" width="24%" />
+  <img src="imgs/waterfowl/20180322_102050_059_R.jpg" width="24%" />
+</p>
+
+**Paper**: None listed. The dataset page says it is the data for "Accurately Wildlife Censusing by Using Deep Learning for UAV-Based Thermal Imageries" but gives no citation.
+
 ## Other related datasets
 
 ### Birds
 
-- [Waterfowl Thermal Dataset](https://data.mendeley.com/datasets/46k66mz9sz/4)
 - [EpicDuck Challenge Dataset](https://datadryad.org/dataset/doi:10.5061/dryad.rd736)
 - [British Antarctic Survey (BAS) Penguin Dataset](https://zenodo.org/records/7702635#.ZChnoHZBxD8)
 - [Florida Wading Birds Dataset](https://zenodo.org/records/5033174)
@@ -358,7 +491,7 @@ Sample images are shown in the paper.
 
 ## Contributing
 
-To suggest a dataset, open an issue or a pull request with the same fields used above: species, method, view, location, date, image count, channels, annotation format, a sample image and the paper.
+To suggest a dataset, open an issue or a pull request with the same fields used above: species, method, view, location, date, image count, channels, annotation format, license, a sample image and the paper.
 
 A weekly link check runs on GitHub Actions, so broken dataset links show up as a failed run.
 

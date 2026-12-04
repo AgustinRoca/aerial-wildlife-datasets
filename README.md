@@ -19,11 +19,10 @@ This repository contains a collection of wildlife annotated images from aerial v
 | [African ungulate and gelada](#african-ungulate-and-gelada-dataset) | Ungulates, gelada, humans | RGB | Birdview | Ethiopia, Kenya | 1,982 images | COCO JSON | CC0 1.0 |
 | [BIRDSAI](#birdsai-benchmarking-ir-dataset-for-surveillance-with-aerial-intelligence) | African animals and humans | Thermal | Oblique | South Africa, Malawi, Zimbabwe | 172 videos | MOT | CDLA-Permissive 1.0 |
 | [AnimalDrone](#animaldrone) | 10 species | RGB | Birdview & oblique | China | 53,644 images | Points | Not stated |
-| [SAVMAP](#savmap) | Large mammals (no species labels) | RGB | Not stated | Namibia | 3.5 GB of images | Polygons (crowdsourced) | AFL 3.0 |
+| [SAVMAP](#savmap) | Large mammals (no species labels) | RGB | Birdview | Namibia | 654 images | Polygons (crowdsourced) | AFL 3.0 |
 | [BuckTales](#bucktales) | Blackbuck | RGB | Birdview | India | 12 videos + 320 images | MOT17, COCO, YOLO | CC BY-SA 4.0 |
-| [KABR](#kabr-kenyan-animal-behavior-recognition) | Giraffe, plains and Grevy's zebras | RGB | Not stated | Kenya | 10+ hours of video | Behaviour labels (no boxes) | CC0 1.0 |
-| [MMLA](#mmla-multi-environment-multi-species-low-altitude-drone-dataset) | Zebras, giraffes, onager, wild dog | RGB | Not stated | Kenya, USA | 155,074 frames | YOLO | CC0 1.0 |
-| [Waterfowl Thermal](#uav-derived-waterfowl-thermal-imagery-dataset) | Waterfowl | Thermal (+ RGB) | Birdview | USA | 542 images | CSV | CC BY 4.0 |
+| [KABR](#kabr-kenyan-animal-behavior-recognition) | Giraffe, plains and Grevy's zebras | RGB | Oblique | Kenya | 10+ hours of video | Behaviour labels (no boxes) | CC0 1.0 |
+| [MMLA](#mmla-multi-environment-multi-species-low-altitude-drone-dataset) | Zebras, giraffes, onager, wild dog | RGB | Oblique | Kenya, USA | 155,074 frames | YOLO | CC0 1.0 |
 
 ## Table of Contents
 
@@ -44,8 +43,6 @@ This repository contains a collection of wildlife annotated images from aerial v
   - [BuckTales](#bucktales)
   - [KABR (Kenyan Animal Behavior Recognition)](#kabr-kenyan-animal-behavior-recognition)
   - [MMLA (Multi-Environment, Multi-Species, Low-Altitude Drone Dataset)](#mmla-multi-environment-multi-species-low-altitude-drone-dataset)
-- [Bird Datasets](#bird-datasets)
-  - [UAV-derived Waterfowl Thermal Imagery Dataset](#uav-derived-waterfowl-thermal-imagery-dataset)
 - [Other related datasets](#other-related-datasets)
   - [Birds](#birds)
   - [Other animals](#other-animals)
@@ -368,7 +365,11 @@ This dataset is only available through BaiDuYun, which makes it difficult to acc
 - **Annotation format**: Dots (unknown format)
 - **License**: Not stated (the repository has no license)
 
-Sample images are shown in the paper.
+The dataset can't be downloaded without BaiduYun, so this figure is linked from the [authors' repository](https://github.com/VisDrone/AnimalDrone) (not copied here). The red circles are the point annotations.
+
+<p float="center">
+    <img src="https://raw.githubusercontent.com/VisDrone/AnimalDrone/master/dataset.jpg" width="98%" />
+</p>
 
 **Paper**: Zhu, P., Peng, T., Du, D., Yu, H., Zhang, L., & Hu, Q. (2021). Graph regularized flow attention network for video animal counting from drones. IEEE Transactions on Image Processing, 30, 5339-5351. https://isrc.iscas.ac.cn/zhanglibo/pdfs/2021/IEEE_Transactions_on_Image_Processing_2021_02.pdf
 
@@ -378,13 +379,18 @@ https://doi.org/10.5281/zenodo.1204408
 
 - **Species**: Large mammals (no species labels)
 - **Method**: Fixed-wing UAV
-- **View**: Not stated
+- **View**: Birdview
 - **Location**: Kuzikus Wildlife Reserve, Namibia
 - **Date**: May 2014
-- **Images**: The dataset page doesn't give a count. It is a 3.5 GB archive of raw JPEG images.
+- **Images**: It contains 654 images (4000×3000 px) with 7,474 crowdsourced polygons, several per animal
 - **Channels**: RGB
 - **Annotation format**: Polygons from a crowdsourcing campaign (ESRI Shapefile and GeoJSON). The dataset page warns that they contain many false positives and should not be used directly as ground truth.
 - **License**: Academic Free License 3.0
+
+<p float="center">
+    <img src="imgs/savmap/5ec5fc1a21c54c23b30a97f5d52a36f3.JPG" width="49%" />
+    <img src="imgs/savmap/26ec1aad6a5248bd9778ff266e6c582e.JPG" width="49%" />
+</p>
 
 **Paper**: Rey, N., Volpi, M., Joost, S., & Tuia, D. (2017). Detecting animals in African Savanna with UAVs and the crowds. Remote Sensing of Environment, 200, 341-351. https://doi.org/10.1016/j.rse.2017.08.026
 
@@ -405,6 +411,11 @@ https://doi.org/10.17617/3.JCZ9WK
 - **Annotation format**: MOT17 (tracking), COCO and YOLO (detection), custom (re-identification)
 - **License**: CC BY-SA 4.0
 
+<p float="center">
+    <img src="imgs/bucktales/cllduy3cv0abf078e67v4g3zw.jpg" width="49%" />
+    <img src="imgs/bucktales/cllduy3d50aqr078e801nb24s.jpg" width="49%" />
+</p>
+
 **Paper**: Naik, H., Yang, J., Das, D., Crofoot, M. C., Rathore, A., & Sridhar, V. H. (2024). BuckTales: A multi-UAV dataset for multi-object tracking and re-identification of wild antelopes. Advances in Neural Information Processing Systems 37 (Datasets and Benchmarks Track). https://arxiv.org/abs/2411.06896
 
 ### KABR (Kenyan Animal Behavior Recognition)
@@ -413,13 +424,19 @@ https://huggingface.co/datasets/imageomics/KABR
 
 - **Species**: Giraffe, plains zebra, Grevy's zebra
 - **Method**: UAV
-- **View**: Not stated
+- **View**: Oblique
 - **Location**: Mpala Research Centre, Kenya
 - **Date**: January 2023
-- **Images**: More than 10 hours of annotated video (5472×3078 px), cut into one clip per animal ("mini-scenes")
+- **Images**: More than 10 hours of annotated video (5472×3078 px), cut into 400×300 px clips that follow one animal each ("mini-scenes")
 - **Channels**: RGB
 - **Annotation format**: Behaviour labels per frame in Charades format (7 behaviours plus "occluded"). There are no bounding boxes.
 - **License**: CC0 1.0
+
+<p float="center">
+    <img src="imgs/kabr/G0067.1_47.jpg" width="32%" />
+    <img src="imgs/kabr/ZG0001.1_47.jpg" width="32%" />
+    <img src="imgs/kabr/ZP0032.1_70.jpg" width="32%" />
+</p>
 
 **Paper**: Kholiavchenko, M., Kline, J., Ramirez, M., Stevens, S., Sheets, A., Babu, R., ... & Stewart, C. (2024). KABR: In-Situ Dataset for Kenyan Animal Behavior Recognition from Drone Videos. In Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (pp. 31-40). https://openaccess.thecvf.com/content/WACV2024W/CV4Smalls/papers/Kholiavchenko_KABR_In-Situ_Dataset_for_Kenyan_Animal_Behavior_Recognition_From_Drone_WACVW_2024_paper.pdf
 
@@ -429,7 +446,7 @@ https://huggingface.co/collections/imageomics/mmla-67f572d3ba17fca922c80182
 
 - **Species**: Plains zebra, Grevy's zebra, reticulated giraffe, Masai giraffe, Persian onager, African wild dog
 - **Method**: UAV (DJI and Parrot)
-- **View**: Not stated
+- **View**: Oblique
 - **Location**: Mpala Research Centre and Ol Pejeta Conservancy, Kenya; The Wilds, Ohio, USA
 - **Date**: January 2023 (Mpala), April-July 2024 (The Wilds), January-February 2025 (Ol Pejeta)
 - **Images**: 155,074 frames from 37 videos, with 811K annotations
@@ -437,40 +454,19 @@ https://huggingface.co/collections/imageomics/mmla-67f572d3ba17fca922c80182
 - **Annotation format**: YOLO
 - **License**: CC0 1.0
 
-**Paper**: Kline, J., Stevens, S., Maalouf, G., Rondeau Saint-Jean, C., Nguyen Ngoc, D., Mirmehdi, M., ... & Schultz Lundquist, U. P. (2025). MMLA: Multi-Environment, Multi-Species, Low-Altitude Drone Dataset. arXiv preprint arXiv:2504.07744. https://arxiv.org/abs/2504.07744
-
-## Bird Datasets
-
-### UAV-derived Waterfowl Thermal Imagery Dataset
-
-https://data.mendeley.com/datasets/46k66mz9sz/4
-
-- **Species**: Waterfowl (species not given)
-- **Method**: UAV, flown at 200 ft above ground
-- **View**: Birdview
-- **Location**: Straightwater WMA, a playa wetland in Nebraska, USA
-- **Date**: Spring, year not stated (dataset published 2021)
-- **Images**: It contains 542 thermal images (640×512 px)
-    - 355 images with waterfowl
-    - 187 images without waterfowl
-    - plus a test orthomosaic of Smith WPA with 2,915 annotated animals
-- **Channels**: Thermal, with the matching RGB images for reference
-- **Annotation format**: CSV (bounding boxes)
-- **License**: CC BY 4.0
-
 <p float="center">
-  <img src="imgs/waterfowl/20180322_101802_359_R_visual.jpg" width="24%" />
-  <img src="imgs/waterfowl/20180322_101802_359_R.jpg" width="24%" />
-  <img src="imgs/waterfowl/20180322_102050_059_R_visual.jpg" width="24%" />
-  <img src="imgs/waterfowl/20180322_102050_059_R.jpg" width="24%" />
+    <img src="imgs/mmla/mpala_DJI_0206_001498.jpg" width="32%" />
+    <img src="imgs/mmla/opc_P0940098_20250311_000350.jpg" width="32%" />
+    <img src="imgs/mmla/wilds_P0100010_000058.jpg" width="32%" />
 </p>
 
-**Paper**: None listed. The dataset page says it is the data for "Accurately Wildlife Censusing by Using Deep Learning for UAV-Based Thermal Imageries" but gives no citation.
+**Paper**: Kline, J., Stevens, S., Maalouf, G., Rondeau Saint-Jean, C., Nguyen Ngoc, D., Mirmehdi, M., ... & Schultz Lundquist, U. P. (2025). MMLA: Multi-Environment, Multi-Species, Low-Altitude Drone Dataset. arXiv preprint arXiv:2504.07744. https://arxiv.org/abs/2504.07744
 
 ## Other related datasets
 
 ### Birds
 
+- [Waterfowl Thermal Dataset](https://data.mendeley.com/datasets/46k66mz9sz/4)
 - [EpicDuck Challenge Dataset](https://datadryad.org/dataset/doi:10.5061/dryad.rd736)
 - [British Antarctic Survey (BAS) Penguin Dataset](https://zenodo.org/records/7702635#.ZChnoHZBxD8)
 - [Florida Wading Birds Dataset](https://zenodo.org/records/5033174)

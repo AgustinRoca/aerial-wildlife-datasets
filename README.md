@@ -1,6 +1,6 @@
 # Aerial Wildlife Datasets for Object Detection
 
-This repository contains a collection of wildlife annotated images from aerial view (either drones or satellites). Please create an issue if you want to add a dataset to this list.
+This repository contains a collection of wildlife annotated images from aerial view (drones, manned aircraft or satellites). Please create an issue if you want to add a dataset to this list.
 
 **Date** is when the images were taken. Entries marked "Published" give the year of the dataset's paper instead.
 
@@ -130,7 +130,7 @@ https://github.com/xiaohuicui/WAID
 https://dataverse.uliege.be/file.xhtml?fileId=11098&version=1.0
 
 - **Species**: Buffalo, elephant, Kob, Topi, Warthog, Waterbuck
-- **Method**: UAV
+- **Method**: UAV (Virunga images) and manned light aircraft (AED images)
 - **View**: Birdview
 - **Location**: DRC, Botswana, Namibia, South Africa
 - **Date**: 2014-2018
@@ -266,11 +266,11 @@ https://data.4tu.nl/articles/dataset/Improving_the_precision_and_accuracy_of_ani
 https://zenodo.org/records/3234780
 
 - **Species**: Elephant
-- **Method**: UAV
-- **View**: Birdview
+- **Method**: Manned light aircraft, about 3,000-4,000 ft above ground
+- **View**: Birdview (cameras up to 35° from nadir)
 - **Location**: South Africa, Botswana, Namibia
 - **Date**: 2014 to 2018
-- **Images**: It contains 2,101 images in total
+- **Images**: The paper reports 2,101 images in total, split as below. The Zenodo page gives 2,074 images with 15,581 elephants.
     - 1,649 train images
         - 12,455 elephants
     - 452 test images

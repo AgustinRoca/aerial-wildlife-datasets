@@ -18,7 +18,7 @@ This repository contains a collection of wildlife annotated images from aerial v
 | [Kenyan Zebras](#kenyan-zebras-dataset) | Zebra | RGB | Oblique | Kenya | 30,627 images | COCO JSON | Not stated |
 | [African ungulate and gelada](#african-ungulate-and-gelada-dataset) | Ungulates, gelada, humans | RGB | Birdview | Ethiopia, Kenya | 1,982 images | COCO JSON | CC0 1.0 |
 | [BIRDSAI](#birdsai-benchmarking-ir-dataset-for-surveillance-with-aerial-intelligence) | African animals and humans | Thermal | Oblique | South Africa, Malawi, Zimbabwe | 172 videos | MOT | CDLA-Permissive 1.0 |
-| [AnimalDrone](#animaldrone) | 10 species | RGB | Birdview & oblique | China | 53,644 images | Points | Not stated |
+| [AnimalDrone](#animaldrone) | 10 species | RGB | Birdview & oblique | China | 54,288 frames | Points (MAT, VOC-style XML) | Not stated |
 | [SAVMAP](#savmap) | Large mammals (no species labels) | RGB | Birdview | Namibia | 654 images | Polygons (crowdsourced) | AFL 3.0 |
 | [BuckTales](#bucktales) | Blackbuck | RGB | Birdview | India | 12 videos + 320 images | MOT17, COCO, YOLO | CC BY-SA 4.0 |
 | [KABR](#kabr-kenyan-animal-behavior-recognition) | Giraffe, plains and Grevy's zebras | RGB | Oblique | Kenya | 10+ hours of video | Behaviour labels (no boxes) | CC0 1.0 |
@@ -353,22 +353,28 @@ https://sites.google.com/view/elizabethbondi/dataset
 
 https://github.com/VisDrone/AnimalDrone
 
-This dataset is only available through BaiDuYun, which makes it difficult to access. The following information is based on the paper: https://isrc.iscas.ac.cn/zhanglibo/pdfs/2021/IEEE_Transactions_on_Image_Processing_2021_02.pdf
+Video frames for animal counting, in two parts: Part A was filmed with the authors' own drones and Part B was collected from the internet. Both parts are only available through Baidu Netdisk, which needs a Baidu account. The counts and formats below come from the downloaded annotation files.
 
-- **Species**: Sheep, cow, horse, yak, wolf, antelope, dog, boar, zebra, giraffe
+- **Species**: Sheep, cow, horse, yak, wolf, antelope, dog, boar, zebra, giraffe (labelled in Part B only)
 - **Method**: UAV
 - **View**: Birdview and Oblique
 - **Location**: China
 - **Date**: Published 2021
-- **Images**: It contains 53,644 images in total with 4,049,168 annotations
+- **Images**: 54,288 frames with 3,569,426 point annotations (the paper reports 53,644 frames and 4,049,168 annotations)
+  - Part A: 14,754 training and 4,830 test frames (1536×810), with 2,080,363 points
+  - Part B: 34,704 frames from 103 clips, with 1,489,063 points
 - **Channels**: RGB
-- **Annotation format**: Dots (unknown format)
+- **Annotation format**: Points
+  - Part A: one MATLAB `.mat` file per frame, with `result{1}.location` (an N×2 array of pixel coordinates) and `result{1}.number`, and no species
+  - Part B: one Pascal VOC-style XML file per frame (exported from the vatic tool), with a species `name` and a `point` per animal. The `size` tags are unreliable: in most files `width` and `height` are swapped
 - **License**: Not stated (the repository has no license)
 
-The dataset can't be downloaded without BaiduYun, so this figure is linked from the [authors' repository](https://github.com/VisDrone/AnimalDrone) (not copied here). The red circles are the point annotations.
+Test frames from Part A (Part B's images, 33 GB, were not downloaded):
 
 <p float="center">
-    <img src="https://raw.githubusercontent.com/VisDrone/AnimalDrone/master/dataset.jpg" width="98%" />
+    <img src="imgs/animaldrone/2041.jpg" width="32%" />
+    <img src="imgs/animaldrone/3001.jpg" width="32%" />
+    <img src="imgs/animaldrone/4201.jpg" width="32%" />
 </p>
 
 **Paper**: Zhu, P., Peng, T., Du, D., Yu, H., Zhang, L., & Hu, Q. (2021). Graph regularized flow attention network for video animal counting from drones. IEEE Transactions on Image Processing, 30, 5339-5351. https://isrc.iscas.ac.cn/zhanglibo/pdfs/2021/IEEE_Transactions_on_Image_Processing_2021_02.pdf
